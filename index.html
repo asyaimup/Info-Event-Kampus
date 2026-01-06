@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Info Kampus — Portal Informasi Event Mahasiswa</title>
+  <meta name="description" content="Portal informasi event kampus: seminar, webinar, workshop, dan lomba. Tanpa pendaftaran di sini — pendaftaran pada penyelenggara." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<style>
+  /* HERO SECTION */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:linear-gradient(180deg,var(--primary-soft),#fff);
+  padding: 60px 0;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* WRAPPER */
+.hero-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+/* TEXT */
+.headline {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  line-height: 1.2;
+  font-weight: 700;
+  color: #4e3b31;
+  margin-bottom: 20px;
+}
+
+.subhead {
+  font-size: 1.05rem;
+  color: #7a6a63;
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+
+/* BUTTONS */
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #b89678;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #a68466;
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  border: 2px solid #b89678;
+  color: #b89678;
+}
+
+.btn-ghost:hover {
+  background: #b89678;
+  color: #fff;
+}
+
+/* IMAGE */
+.hero-visual {
+  position: relative;
+  width: 100%;
+}
+
+.hero-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .subhead {
+    margin: 0 auto 32px;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+}
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 32px;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hero-image.active {
+  opacity: 1;
+}
+
+
+</style>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#home">EventInfoKampus</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#events" class="nav-link">Event</a></li>
+        <li><a href="#kategori" class="nav-link">Kategori</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h1 class="headline">Temukan Event Kampus Terbaik — Seminar, Webinar, Workshop, & Lomba</h1>
+        <p class="subhead">Koleksi event kampus terkini untuk mengembangkan kompetensi, jaringan, dan pengalamanmu. Pendaftaran dilakukan pada penyelenggara.</p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">Telusuri Event</a>
+          <a href="#kategori" class="btn btn-ghost">Kategori</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+  <img 
+    src="img/stmikkomput.jpg" 
+    alt="Ilustrasi Event Kampus" 
+    class="hero-image"
+  >
+</div> -->
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-wrapper">
+
+      <div class="hero-content">
+        <h1 class="headline">
+          Temukan Event Kampus Terbaik — Seminar, Webinar, Workshop, & Lomba
+        </h1>
+
+        <p class="subhead">
+          Koleksi event kampus terkini untuk mengembangkan kompetensi, jaringan,
+          dan pengalamanmu. Pendaftaran dilakukan pada penyelenggara.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">Telusuri Event</a>
+          <a href="#kategori" class="btn btn-ghost">Kategori</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+  <div class="hero-slider">
+    <img src="img/stmikkomput.jpg" class="hero-image active" alt="Event Kampus 1" />
+    <img src="img/3sia.jpg" class="hero-image" alt="Event Kampus 2" />
+    <img src="img/sistem informasi.jpeg" class="hero-image" alt="Event Kampus 3" />
+  </div>
+</div>
+
+
+    </div>
+  </section>
+</main>
+
+
+    </section>
+
+    <section id="kategori" class="container filters-section">
+      <h2 class="section-title">Filter & Kategori</h2>
+      <div class="filters" role="tablist" aria-label="Filter kategori">
+        <button class="filter-btn active" data-category="All">Semua</button>
+        <button class="filter-btn" data-category="Seminar">Seminar</button>
+        <button class="filter-btn" data-category="Webinar">Webinar</button>
+        <button class="filter-btn" data-category="Workshop">Workshop</button>
+        <button class="filter-btn" data-category="Lomba">Lomba</button>
+      </div>
+    </section>
+
+    <section id="events" class="container events-section">
+      <h2 class="section-title">Daftar Event</h2>
+      <p class="muted">Klik kartu untuk melihat detail. Tombol "Daftar Sekarang" akan mengarahkan ke website/WhatsApp penyelenggara.</p>
+      <div id="cards" class="cards-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="detail" class="container detail-section visually-hidden">
+      <button id="back-to-list" class="btn btn-ghost">← Kembali ke Daftar</button>
+      <article id="event-detail" class="detail-card">
+        <!-- will be populated by JS -->
+      </article>
+    </section>
+
+    <section id="tentang" class="container about-section">
+      <h2 class="section-title">Tentang</h2>
+      <p>Event Info Kampus adalah portal pihak ketiga yang mengumpulkan informasi event kampus untuk membantu mahasiswa menemukan kesempatan belajar dan berkompetisi. Kami tidak menyelenggarakan event dan tidak menyimpan data pendaftar — pendaftaran dilakukan langsung di halaman penyelenggara.</p>
+    </section>
+
+    <section id="kontak" class="container contact-section">
+      <h2 class="section-title">Kontak</h2>
+      <p class="muted">Butuh bantuan atau ingin berkolaborasi? Hubungi kami melalui email: <a href="stmikkomputama@info.ac.id">stmikkomputama@info.ac.id</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Event Info Kampus</h3>
+        <p class="muted">Portal informasi event untuk mahasiswa — hanya sebagai penghubung ke penyelenggara.</p>
+      </div>
+      
+<!-- Font Awesome CDN -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<div class="social-box">
+  <h4>Media Sosial</h4>
+  <p class="muted social-links">
+    <a href="https://www.instagram.com/univ_komputama/" class="social instagram">
+      <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+
+    <a href="https://www.facebook.com/universitas.komputama.9" class="social line">
+      <i class="fa-brands fa-line"></i> Facebook
+    </a>
+
+    <a href="https://www.youtube.com/@univkomputama7994" class="social youtube">
+      <i class="fa-brands fa-youtube"></i> YouTube
+    </a>
+  </p>
+</div>
+
+
+      <div>
+        <h4>Disclaimer</h4>
+        <p class="muted small">Informasi event dikumpulkan dari penyelenggara. Pendaftaran dilakukan di website pihak penyelenggara — kami tidak menyimpan data pendaftar.</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <small>© <span id="year"></span> Event Info Kampus — Made for Annisa Anas Tasya</small>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast visually-hidden" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+
+  <script>
+  const slides = document.querySelectorAll(".hero-image");
+  let currentSlide = 0;
+
+  setInterval(() => {
+    slides[currentSlide].classList.remove("active");
+    currentSlide = (currentSlide + 1) % slides.length;
+    slides[currentSlide].classList.add("active");
+  }, 3500); // ganti tiap 3.5 detik
+</script>
+
+</body>
+</html>
